@@ -1,0 +1,73 @@
+﻿##############################
+# Build results
+##############################
+bin/
+obj/
+
+##############################
+# Visual Studio
+##############################
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+##############################
+# Arquivos temporários
+##############################
+*.log
+*.cache
+*.tmp
+*.temp
+
+##############################
+# Debug / Release
+##############################
+Debug/
+Release/
+
+##############################
+# Arquivos compilados
+##############################
+*.exe
+*.dll
+*.pdb
+
+##############################
+# NuGet
+##############################
+packages/
+*.nupkg
+*.snupkg
+
+##############################
+# Configurações locais (CUIDADO)
+##############################
+appsettings.Development.json
+appsettings.Local.json
+
+##############################
+# Arquivos de ambiente
+##############################
+.env
+
+##############################
+# Outlook / arquivos locais
+##############################
+*.pst
+*.ost
+
+##############################
+# Sistema operacional
+##############################
+.DS_Store
+Thumbs.db
+
+# PDFs gerados / entrada
+*.pdf
+
+# Pastas de processamento (se existirem)
+Arquivos/
+Saida/
+Temp/
